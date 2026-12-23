@@ -1,0 +1,47 @@
+{
+	"$schema": "https://playground.wordpress.net/blueprint-schema.json",
+	"meta": {
+		"title": "Harrow & Finch",
+		"author": "belfamrf",
+		"description": "Concept WordPress site for a fictional home cleaning company."
+	},
+	"landingPage": "/",
+	"preferredVersions": {
+		"php": "8.3",
+		"wp": "latest"
+	},
+	"steps": [
+		{
+			"step": "installTheme",
+			"themeData": {
+				"resource": "git:directory",
+				"url": "https://github.com/belfamrf/harrow-finch-wordpress",
+				"ref": "main",
+				"refType": "branch",
+				"path": "wp-content/themes/harrow-finch"
+			},
+			"options": {
+				"activate": true,
+				"targetFolderName": "harrow-finch"
+			}
+		},
+		{
+			"step": "installPlugin",
+			"pluginData": {
+				"resource": "git:directory",
+				"url": "https://github.com/belfamrf/harrow-finch-wordpress",
+				"ref": "main",
+				"refType": "branch",
+				"path": "wp-content/plugins/harrow-finch-core"
+			},
+			"options": {
+				"activate": true,
+				"targetFolderName": "harrow-finch-core"
+			}
+		},
+		{
+			"step": "runPHP",
+			"code": "<?php require '/wordpress/wp-load.php'; require WP_PLUGIN_DIR . '/harrow-finch-core/seed.php';"
+		}
+	]
+}

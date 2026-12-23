@@ -1,0 +1,203 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"settings": {
+		"appearanceTools": true,
+		"useRootPaddingAwareAlignments": true,
+		"layout": {
+			"contentSize": "1320px",
+			"wideSize": "1320px"
+		},
+		"color": {
+			"defaultPalette": false,
+			"defaultGradients": false,
+			"palette": [
+				{
+					"slug": "pine",
+					"name": "Pine",
+					"color": "#134E4A"
+				},
+				{
+					"slug": "teal",
+					"name": "Teal",
+					"color": "#0F766E"
+				},
+				{
+					"slug": "mint",
+					"name": "Mint",
+					"color": "#CCFBF1"
+				},
+				{
+					"slug": "mist",
+					"name": "Mist",
+					"color": "#F0FDFA"
+				},
+				{
+					"slug": "paper",
+					"name": "White",
+					"color": "#FFFFFF"
+				},
+				{
+					"slug": "amber",
+					"name": "Amber",
+					"color": "#D97706"
+				}
+			]
+		},
+		"typography": {
+			"defaultFontSizes": false,
+			"fontFamilies": [
+				{
+					"slug": "display",
+					"name": "Gabarito",
+					"fontFamily": "Gabarito, sans-serif",
+					"fontFace": [
+						{
+							"fontFamily": "Gabarito",
+							"fontWeight": "400 900",
+							"fontStyle": "normal",
+							"fontDisplay": "swap",
+							"src": [
+								"file:./assets/fonts/gabarito.woff2"
+							]
+						}
+					]
+				},
+				{
+					"slug": "body",
+					"name": "Instrument Sans",
+					"fontFamily": "'Instrument Sans', sans-serif",
+					"fontFace": [
+						{
+							"fontFamily": "Instrument Sans",
+							"fontWeight": "400 700",
+							"fontStyle": "normal",
+							"fontDisplay": "swap",
+							"src": [
+								"file:./assets/fonts/instrument-sans.woff2"
+							]
+						}
+					]
+				}
+			],
+			"fontSizes": [
+				{
+					"slug": "small",
+					"name": "Small",
+					"size": "0.95rem"
+				},
+				{
+					"slug": "medium",
+					"name": "Medium",
+					"size": "1.125rem"
+				},
+				{
+					"slug": "large",
+					"name": "Large",
+					"size": "clamp(1.35rem, 1.2rem + .7vw, 1.75rem)"
+				},
+				{
+					"slug": "x-large",
+					"name": "Heading",
+					"size": "clamp(2.6rem, 1.4rem + 5vw, 5.75rem)"
+				},
+				{
+					"slug": "huge",
+					"name": "Hero",
+					"size": "clamp(3.9rem, 1rem + 11.5vw, 11rem)"
+				}
+			]
+		}
+	},
+	"styles": {
+		"color": {
+			"background": "var(--wp--preset--color--paper)",
+			"text": "var(--wp--preset--color--pine)"
+		},
+		"typography": {
+			"fontFamily": "var(--wp--preset--font-family--body)",
+			"fontSize": "var(--wp--preset--font-size--medium)",
+			"lineHeight": "1.5"
+		},
+		"spacing": {
+			"padding": {
+				"left": "clamp(1.15rem, 4vw, 3.5rem)",
+				"right": "clamp(1.15rem, 4vw, 3.5rem)"
+			},
+			"blockGap": "1.25rem"
+		},
+		"elements": {
+			"heading": {
+				"typography": {
+					"fontFamily": "var(--wp--preset--font-family--display)",
+					"fontWeight": "800",
+					"lineHeight": "0.95",
+					"letterSpacing": "-0.025em"
+				}
+			},
+			"h1": {
+				"typography": {
+					"fontSize": "var(--wp--preset--font-size--huge)",
+					"lineHeight": "0.88",
+					"letterSpacing": "-0.03em"
+				}
+			},
+			"h2": {
+				"typography": {
+					"fontSize": "var(--wp--preset--font-size--x-large)"
+				}
+			},
+			"h3": {
+				"typography": {
+					"fontSize": "var(--wp--preset--font-size--large)",
+					"lineHeight": "1.1",
+					"letterSpacing": "-0.02em"
+				}
+			},
+			"link": {
+				"color": {
+					"text": "currentColor"
+				}
+			},
+			"button": {
+				"color": {
+					"background": "var(--wp--preset--color--amber)",
+					"text": "#000000"
+				},
+				"border": {
+					"radius": "14px"
+				},
+				"typography": {
+					"fontWeight": "700",
+					"fontSize": "1.125rem"
+				},
+				"spacing": {
+					"padding": {
+						"top": "1.05rem",
+						"bottom": "1.05rem",
+						"left": "1.75rem",
+						"right": "1.75rem"
+					}
+				},
+				":hover": {
+					"color": {
+						"background": "var(--wp--preset--color--ink)",
+						"text": "var(--wp--preset--color--paper)"
+					}
+				}
+			}
+		}
+	},
+	"templateParts": [
+		{
+			"name": "header",
+			"title": "Header",
+			"area": "header"
+		},
+		{
+			"name": "footer",
+			"title": "Footer",
+			"area": "footer"
+		}
+	]
+}

@@ -1,0 +1,9 @@
+{
+	"$schema": "https://playground.wordpress.net/blueprint-schema.json",
+	"landingPage": "/",
+	"steps": [
+		{ "step": "activateTheme", "themeFolderName": "harrow-finch" },
+		{ "step": "activatePlugin", "pluginPath": "harrow-finch-core/harrow-finch-core.php" },
+		{ "step": "runPHP", "code": "<?php require '/wordpress/wp-load.php'; require WP_PLUGIN_DIR . '/harrow-finch-core/seed.php';" }
+	]
+}
